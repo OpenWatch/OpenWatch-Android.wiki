@@ -35,3 +35,4 @@ public class SECRETS {
         public static final String TWITTER_CONSUMER_SECRET = "twitter-consumer-secret";
 }
 ```
+- You'll also want to make a file `app/OpenWatch/res/raw/owkeystore`, which can be empty for testing compilation.
