@@ -23,3 +23,15 @@ allprojects {
     }
 }
 ```
+- The API secrets are not stored in the git repository.  A quick stub to deal with that later is to make a file `app/OpenWatch/src/org/ale/openwatch/SECRETS.java` with this content:
+```
+package org.ale.openwatch;
+
+public class SECRETS {
+        public static final String SSL_KEYSTORE_PASS = "ssl-keystore-pass";
+        public static final String MIXPANEL_KEY = "mixpanel-key";
+        public static final String GCM_SENDER_ID = "gcm-sender-id";
+        public static final String BUGSENSE_API_KEY = "bugsense-api-key";
+        public static final String TWITTER_CONSUMER_SECRET = "twitter-consumer-secret";
+}
+```
