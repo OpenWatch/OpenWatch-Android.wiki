@@ -7,6 +7,7 @@ How can we breathe new life into this app?
 Please edit this to move it towards being clear steps.
 
 - Uses SDK API 18, which is Android 4.3 Jelly Bean.
+- Uses SDK Build Tools 17.0.0 .  In Android Studio, this means enabling in the SDK settings 'show package details' to find this old version.
 - Uses gradle 1.6
 - gradle 1.6 uses plaintext HTTP connections to repo1.maven.org, which nowadays only accepts HTTPS connections.  One solution is to wrap `openssl s_client -connect 151.101.248.209:443` with a `socat` or `netcat` listener on localhost port 80, and add to `/etc/hosts` (or equivalent hosts file) the line `127.0.0.1 repo1.maven.org`.  This lets gradle 1.6 download dependencies via a local proxy.
 - Libraries are stored as submodules, so one must `git submodule update --init`
